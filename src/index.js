@@ -9,6 +9,7 @@ import Aboutus from './components/about-us/about-us';
 import Contactus from './components/about-us/contact-us';
 // import UserProvider from './components/context/context';
 import { UserContext } from './components/context/context';
+ import  Product from './components/products/product';
 
 
 const user = {
@@ -27,6 +28,7 @@ root.render(
           <Route path='/' element={<App />} />
           <Route path='/about' element={<Aboutus />} />
           <Route path='/contact' element={<Contactus />} />
+          <Route path='/product' element={<Product />} />
         </Routes>
       </BrowserRouter>
     </UserContext.Provider>
